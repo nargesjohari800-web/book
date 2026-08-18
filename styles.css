@@ -1,0 +1,207 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/*   برای موس */
+/* کل صفحه موس قلم کلاسیک */
+body, a, button {
+    cursor: url("./moves.png"), auto; /* بدون hotspot */
+}
+
+/*  */
+body {
+    font-family: serif;
+    background: #f4e8d5;
+    margin: 0;
+    padding: 0;
+}
+
+/* .header {
+    text-align: center;
+    padding: 0;
+    height: 425px; 
+    background-image: url(./heder.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+} */
+.header {
+    height: 429px;
+    background:
+        linear-gradient(rgba(60, 35, 20, 0.6), rgba(60, 35, 20, 0.6)),
+        url("./heder.png") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #f3e5c8;
+    font-size: 42px;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 5px #000;
+}
+
+/* .navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    background: #775c3d;
+    padding: 15px;
+}
+
+.navbar a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+} */
+/* ===== NAVBAR ===== */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 40px;
+
+    background: linear-gradient(to bottom, #5a3b22, #3b2415);
+    box-shadow:
+        inset 0 3px 6px rgba(0, 0, 0, 0.6),
+        0 3px 6px rgba(0, 0, 0, 0.4);
+
+    border-top: 2px solid #8a5a34;
+    border-bottom: 2px solid #2a1a10;
+    
+}
+
+/* ===== LEFT SIDE ===== */
+
+.nav-left ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-left a {
+    text-decoration: none;
+    color: #f3e5c8;
+    font-size: 18px;
+    font-family: serif;
+    letter-spacing: 1px;
+    padding: 8px 0;
+    transition: 0.3s;
+}
+
+.nav-left a:hover {
+    color: #fff;
+    border-bottom: 2px solid #c8a77b;
+}
+
+/* ===== RIGHT SIDE (SEARCH) ===== */
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.nav-right input {
+    padding: 6px 10px;
+    border-radius: 4px;
+    border: 1px solid #8a5a34;
+    background: #f4e8d5;
+    outline: none;
+}
+
+.nav-right button {
+    padding: 6px 10px;
+    border: none;
+    cursor: pointer;
+    background: #8a5a34;
+    color: #fff;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.nav-right button:hover {
+    background: #a06a40;
+}
+
+
+.search-section {
+    text-align: center;
+    margin: 20px;
+}
+
+.search-section input {
+    width: 300px;
+    padding: 10px;
+}
+
+.filters {
+    text-align: center;
+    margin: 20px;
+}
+
+.filters button {
+    padding: 10px 20px;
+    margin: 5px;
+    border: none;
+    background: #c8a77b;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.authors-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.author-card {
+    background: #fff;
+    border: 1px solid #d8c3a1;
+    padding: 15px;
+    text-align: center;
+    border-radius: 6px;
+}
+
+.author-card img {
+    width: 100%;
+    border-radius: 6px;
+}
+
+.genres {
+    text-align: center;
+    padding: 30px;
+}
+
+.genre-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.genre-card {
+    background: #dac3a4;
+    padding: 20px;
+    border-radius: 6px;
+    font-size: 18px;
+    font-weight: bold;
+}
+footer{
+
+
+        height: 300px;
+    background:
+        linear-gradient(rgba(60, 35, 20, 0.6), rgba(60, 35, 20, 0.6)),
+        url("./fother.png") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #f3e5c8;
+    font-size: 42px;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 5px #000;
+}
